@@ -5,6 +5,7 @@
 | id  | String  | not null, primary key | 
 | username |  String(30)  | not null, unique|
 | profilePic |  String  | allow null|
+| email |  String  | null,unique|
 | hashedPassword |  String(50)  | not null |
 | createdAt | timeStamp  | not null |
 | updatedAt |  timeStamp   | not null |
