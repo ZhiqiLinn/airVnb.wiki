@@ -1,7 +1,7 @@
 # API-Routes
 
 **Listings**
-> *  As a logged out user, I want to be able to view all listings by clicking on the "Listings" button associated with the nav-bar.
+> *  As either logged out or logged in user, I want to be able to view all listings by clicking on the "Listings" button associated with the nav-bar.
 >> * GET /Listings
 
 **Listings**
