@@ -28,7 +28,6 @@ address | string | not null
 city | string | not null
 state | string | not null
 price | string |  not null
-cleaningFee | string |  not null
 serviceFee | string |  not null
 img1 | string | not null
 img2 | string | allow null
