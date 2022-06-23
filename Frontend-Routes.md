@@ -1,4 +1,4 @@
-Front-End Routes
+
 
 ## Home Page '/'
 > This page displays the splash page.
