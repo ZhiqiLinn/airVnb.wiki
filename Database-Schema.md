@@ -22,6 +22,7 @@
 | Column Name | Data Type | Details  
 -- | -- | --
 id | integer | not null, primary key
+userId | integer | not null, unique
 name | string (30) | not null
 about| text | not null
 address | string | not null
