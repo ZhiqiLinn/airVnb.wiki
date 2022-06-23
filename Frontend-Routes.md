@@ -18,33 +18,34 @@ Front-End Routes
 > * POST /signup
 > > > > This page displays a sign up form and allows user to sign up.
 
-## Listings Page '/Listings'
-
-> * GET /Listings
-> > > > This page displays all the Listings.
-> * POST /Listings/Posting
+## Listings Page '/posting'
+> * POST /posting
 > > > > This page displays a listing posting form and allows user to post a listing.
-> * GET /Listings/:id
-> > > > This page displays listing detail page.
-> * POST /Listings/:id/booking
+
+## Listings Page '/listing'
+> * GET /listing
+> > > > This page displays all the Listings.
+> * GET /listing/:id
+> > > > This page displays listing detail page that allows either logged in or logged user to view.
+> * POST /listing/:id/booking
 > > > > This page displays a listing posting form and allows user to reserve a booking.
 
-## User Listings Page '/User/:id/Listings'
-> * GET /User/:id/Listings
+## User Listings Page '/user/:id/Listings'
+> * GET /user/:id/listing
 > > > > This page displays all the Listings that were posted by the logged in user.
-> * GET /User/:id/Listings/:id
+> * GET /user/:id/listing/:id
 > > > > This page displays detail of a listing that was posted by the logged in user.
-> * PUT /User/:id/Listings/:id
+> * PUT /listing/:id
 > > > > This page allows user to edit a listing that was posted by the logged in user
-> * DELETE /User/:id/Listings/:id
+> * DELETE /listing/:id
 > > > > This page allows user to delete a listing that was posted by the logged in user
 
-## User Bookings Page '/User/:id/Bookings'
-> * GET /User/:id/Bookings
+## User Bookings Page '/user/:id/Booking'
+> * GET /user/:id/booking
 > > > > This page displays all the bookings that were reserved by the logged in user.
-> * GET /User/:id/Bookings/:id
+> * GET /user/:id/booking/:id
 > > > > This page displays detail of a booking that was reserved by the logged in user.
-> * PUT /User/:id/Bookings/:id
+> * PUT /booking/:id
 > > > > This page allows user to edit a booking that was reserved by the logged in user
-> * DELETE /User/:id/Bookings/:id
+> * DELETE /booking/:id
 > > > > This page allows user to delete a booking that was reserved by the logged in user
