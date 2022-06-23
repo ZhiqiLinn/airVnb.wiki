@@ -23,7 +23,7 @@
 -- | -- | --
 id | integer | not null, primary key
 userId | integer | not null, unique
-name | string (30) | not null
+name | string | not null
 about| text | not null
 address | string | not null
 city | string | not null
