@@ -10,7 +10,7 @@
 >>>> Read all listings
 >> * GET /user/:id/listing/:id 
 >>>> Read one listing
->> * POST /listing
+>> * POST /posting
 >> * PUT /listing/:id
 >> * DELETE /listing/:id
 
