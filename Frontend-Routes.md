@@ -39,7 +39,6 @@ This page displays all the Listings that were posted by the logged in user.
 > * DELETE /listings/:id
 
 ## User Listing Detail Page '/listings/:id'
-#### Link:
 **API:**
 > * PUT /listings/:id
 > * DELETE /listings/:id
