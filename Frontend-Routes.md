@@ -28,23 +28,24 @@ This page displays all the Listings.
 #### Link:
 > * /listings/:id
 #### API:
-> * POST /listings/:id/bookings
+> * POST /listings
 
-## User Listings Page '/user/:id/listings'
+## User Listings Page '/users/listings'
 This page displays all the Listings that were posted by the logged in user.
 #### Link:
 > * listings/:id
 #### API:
+> * PUT /listings/:id
 > * DELETE /listings/:id
 
 ## User Listing Detail Page '/listings/:id'
 #### Link:
-> * /user/:id/bookings
 #### API:
 > * PUT /listings/:id
+> * DELETE /listings/:id
 > * POST /bookings
 
-## User Bookings Page '/user/:id/bookings'
+## User Bookings Page '/users/bookings'
 This page displays all the bookings that were reserved by the logged in user.
 #### Link:
 > * /bookings/:id
@@ -52,9 +53,9 @@ This page displays all the bookings that were reserved by the logged in user.
 > * PUT /bookings/:id
 > * DELETE /bookings/:id
 
-## User Bookings Detail Page '/bookingss/:id'
+## User Bookings Detail Page '/bookings/:id'
 #### Link:
-> * /user/:id/bookings
+> * /user/bookings
 #### API:
 > * PUT /bookings/:id
-> * POST /bookings
+> * DELETE /bookings/:id
