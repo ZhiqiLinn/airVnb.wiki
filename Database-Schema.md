@@ -1,71 +1,85 @@
 
-![image](https://user-images.githubusercontent.com/90532956/174338050-05f128bc-f7bf-4e02-9cb2-65b1fa89fb66.png)
+![image](https://user-images.githubusercontent.com/90532956/182042229-db74f257-9446-4e87-9fe6-137fa981596a.png)
+
 
 ## Users 
 | Column Name  | Data Type | Details  |
 | ------------- | ------------- | ------------- |
 | id  | String  | not null, primary key | 
 | username |  String(30)  | not null, unique|
-| profilePic |  String  | allow null|
+| profilePic |  String  | not null|
 | email |  String  | null,unique|
+| password |  String(50)  | not null |
 | hashedPassword |  String(50)  | not null |
 | createdAt | timeStamp  | not null |
 | updatedAt |  timeStamp   | not null |
 
-* One user can **hasMany** listings
-* One user can **hasMany** bookings
-* One user can **hasMany** reviews
+* One user can **hasMany** servers
+* One user can **hasMany** member profile
+* One user can **hasMany** messages
 
 
 
-## Listings
+## Servers
 | Column Name | Data Type | Details  
 -- | -- | --
 id | integer | not null, primary key
-userId | integer | not null, unique
 name | string | not null
-about| text | not null
-address | string | not null
-city | string | not null
-state | string | not null
-price | string |  not null
-serviceFee | string |  not null
-img1 | string | not null
-img2 | string | allow null
-img3 | string | allow null
-created_at | timeStamp | not null
-updated_at | timeStamp | not null
+server_pic | url | not null
+default_role | string | not null
+owner_id | integer | not null
 
-* One listing can only **belongsTo** one user
-* One listing can **hasMany** bookings
-* One listing can **hasMany** reviews
+* One server can only **belongsTo** one user
+* One server can **hasMany** channels
+* One server can **hasMany** members
+* One server can **hasMany** roles
 
-## Bookings
-Column Name | Data Type | Details
+
+## Channels
+| Column Name | Data Type | Details  
 -- | -- | --
 id | integer | not null, primary key
-userId | integer | not null, unique
-listingId | integer | not null, unique
-checkIn | date | not null
-checkOut | date | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+name | string | not null
+server_id | integer | not null
 
-* One booking can only **belongsTo** one user
-* One booking can only **belongsTo** one listing
+* One channel can only **belongsTo** one server
+* One channel can **hasMany** messages
 
---------------------------------------
-## Reviews (Bonus)
-Column Name | Data Type | Details
+## Messages
+| Column Name | Data Type | Details  
 -- | -- | --
 id | integer | not null, primary key
-userId | integer | not null, unique
-listingId | integer | not null, unique
-rating | integer | not null
-content | string (1000) | not null
-created_at | datetime | not null
-updated_at | datetime | not null
+message | string | not null
+member_id | integer | not null
+channel_id | integer | not null
 
-* One review can only **belongsTo** one user
-* One review can only **belongsTo** one listing
+* One message can only **belongsTo** one channel
+* One message can only **belongsTo** one member
+
+## Members
+| Column Name | Data Type | Details  
+-- | -- | --
+id | integer | not null, primary key
+server_nickname | string | not null
+user_id | integer | not null
+role_id | integer | not null
+server_id | integer | not null
+
+* One member can only **belongsTo** one user
+* One member can only **belongsTo** one server
+* One member can only **belongsTo** one role
+* One member can **hasMany** messages
+
+
+## Roles
+| Column Name | Data Type | Details  
+-- | -- | --
+id | integer | not null, primary key
+title| string | not null
+color| string | not null
+server_id | integer | not null
+
+* One role can only **belongsTo** one server
+* One role can **hasMany** members
+
 
